@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Capital Smart Motors — Gujranwala · Coming Soon</title>
+  <meta name="description" content="Capital Smart Motors is bringing next-generation smart mobility to Gujranwala. A curated fleet of imported EVs and intelligent vehicles. Reserve your place on the list." />
+  <meta name="theme-color" content="#0A0A0C" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Capital Smart Motors — Gujranwala" />
+  <meta property="og:description" content="Next-generation smart mobility is arriving in Gujranwala. Join the list." />
+  <meta property="og:site_name" content="Capital Smart Motors" />
+
+  <!-- Fonts: loaded by the visitor's browser. System fallbacks defined in CSS. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Expanded:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ambient background layers (fixed, decorative) -->
+  <div class="atmosphere" aria-hidden="true">
+    <div class="atmosphere__glow"></div>
+    <div class="atmosphere__grain"></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Capital Smart Motors home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="28" height="28">
+          <path d="M41 21.5c-2.3-2.2-5.4-3.5-8.9-3.5-7.1 0-12.8 5.8-12.8 13.4S25 44.8 32.1 44.8c3.5 0 6.6-1.3 8.9-3.5" fill="none" stroke="var(--accent)" stroke-width="5.4" stroke-linecap="round"/>
+          <circle cx="45.2" cy="41.6" r="3.1" fill="var(--accent-glow)"/>
+        </svg>
+      </span>
+      <span class="brand__text">Capital Smart Motors</span>
+    </a>
+    <span class="site-header__loc">Gujranwala&nbsp;·&nbsp;PK</span>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Cinematic stage: parallax car silhouette + grid floor + light sweep -->
+      <div class="stage" aria-hidden="true">
+        <div class="stage__grid" data-parallax="0.12"></div>
+        <div class="stage__sweep" data-parallax="0.05"></div>
+        <div class="stage__car" data-parallax="0.22">
+          <!-- Zeekr X-style compact EV crossover silhouette -->
+          <svg class="carsvg" viewBox="0 0 1200 460" role="img" aria-label="Silhouette of a Zeekr X electric crossover">
+            <defs>
+              <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2a2c31"/>
+                <stop offset="0.42" stop-color="#4a4d54"/>
+                <stop offset="0.6" stop-color="#23252a"/>
+                <stop offset="1" stop-color="#0e0f12"/>
+              </linearGradient>
+              <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0c1116"/>
+                <stop offset="1" stop-color="#1b2129"/>
+              </linearGradient>
+              <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#6d7178"/>
+                <stop offset="1" stop-color="#1a1c20"/>
+              </linearGradient>
+              <radialGradient id="head" cx="0.5" cy="0.5" r="0.5">
+                <stop offset="0" stop-color="#ffffff"/>
+                <stop offset="0.4" stop-color="#e9f4ff"/>
+                <stop offset="1" stop-color="#3a5f7a" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <!-- ground contact shadow -->
+            <ellipse cx="600" cy="410" rx="470" ry="26" fill="#000" opacity="0.55"/>
+
+            <!-- body -->
+            <path d="M112 350
+                     C120 300 150 286 196 280
+                     L296 214
+                     C330 190 372 178 420 176
+                     L742 176
+                     C812 176 858 190 902 226
+                     L980 286
+                     C1030 292 1066 300 1088 316
+                     C1108 330 1110 344 1102 356
+                     L1090 372
+                     C1082 380 1070 384 1054 384
+                     L150 384
+                     C126 384 110 372 112 350 Z" fill="url(#body)"/>
+
+            <!-- lower cladding accent -->
+            <path d="M150 384 L1054 384 C1070 384 1082 380 1090 372 L1096 366
+                     L128 366 C132 376 140 384 150 384 Z" fill="#0b0c0e" opacity="0.9"/>
+
+            <!-- greenhouse / glass -->
+            <path d="M320 214 C348 194 384 186 424 186 L720 186
+                     C778 186 818 198 856 226 L900 262 L318 262 Z" fill="url(#glass)"/>
+            <!-- pillar -->
+            <rect x="560" y="188" width="12" height="74" fill="#15171b" opacity="0.85"/>
+            <!-- roof rail hint -->
+            <rect x="360" y="182" width="360" height="8" rx="4" fill="#101215"/>
+
+            <!-- red character light strip (brand accent) -->
+            <rect x="150" y="300" width="120" height="9" rx="4.5" fill="var(--accent)"/>
+            <rect x="1010" y="300" width="70" height="9" rx="4.5" fill="var(--accent-glow)"/>
+
+            <!-- headlight glow -->
+            <circle cx="1088" cy="316" r="52" fill="url(#head)" opacity="0.9"/>
+
+            <!-- wheels -->
+            <g>
+              <circle cx="322" cy="384" r="86" fill="#0a0b0d"/>
+              <circle cx="322" cy="384" r="86" fill="none" stroke="url(#rim)" stroke-width="6"/>
+              <circle cx="322" cy="384" r="40" fill="none" stroke="#5b5f66" stroke-width="10"/>
+              <circle cx="322" cy="384" r="12" fill="#3a3d43"/>
+            </g>
+            <g>
+              <circle cx="884" cy="384" r="86" fill="#0a0b0d"/>
+              <circle cx="884" cy="384" r="86" fill="none" stroke="url(#rim)" stroke-width="6"/>
+              <circle cx="884" cy="384" r="40" fill="none" stroke="#5b5f66" stroke-width="10"/>
+              <circle cx="884" cy="384" r="12" fill="#3a3d43"/>
+            </g>
+          </svg>
+        </div>
+        <div class="stage__floorfade"></div>
+      </div>
+
+      <div class="hero__content shell">
+        <p class="eyebrow reveal">
+          <span class="eyebrow__dot"></span>Capital Smart Motors · Gujranwala
+        </p>
+        <h1 id="hero-title" class="hero__title reveal" style="--i:1">
+          The future of driving,<br />arriving in Gujranwala.
+        </h1>
+        <p class="hero__sub reveal" style="--i:2">
+          A curated house of intelligent electric vehicles — engineered for the road ahead. Be first through the doors.
+        </p>
+
+        <form class="capture reveal" id="hero-form" novalidate style="--i:3">
+          <div class="capture__field">
+            <label class="visually-hidden" for="hero-email">Email address</label>
+            <input
+              class="capture__input"
+              id="hero-email"
+              name="email"
+              type="email"
+              inputmode="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            />
+            <button class="capture__btn" type="submit">
+              <span>Join the list</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <p class="capture__note" data-role="note">No spam — just one message when we open.</p>
+        </form>
+
+        <p class="hero__badge reveal" style="--i:4">
+          <span class="pulse"></span> Grand opening · 2026
+        </p>
+      </div>
+
+      <a class="scrollcue" href="#vision" aria-label="Scroll to explore">
+        <span>Scroll</span>
+        <span class="scrollcue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ 2. VISION ============ -->
+    <section class="vision" id="vision" aria-labelledby="vision-title">
+      <div class="shell">
+        <p class="section-label reveal">01 — The Vision</p>
+        <h2 id="vision-title" class="vision__title reveal" style="--i:1">
+          We're not opening another car showroom. We're opening a
+          <span class="accent-text">smarter way to own the road.</span>
+        </h2>
+        <p class="vision__body reveal" style="--i:2">
+          Capital Smart Motors brings verified imported EVs and next-generation smart vehicles to
+          Gujranwala — with transparent pricing, honest guidance, and service you can trust long
+          after the keys change hands.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 3. WHAT'S COMING ============ -->
+    <section class="coming" id="coming" aria-labelledby="coming-title">
+      <div class="shell">
+        <p class="section-label reveal">02 — What's Coming</p>
+        <h2 id="coming-title" class="coming__title reveal" style="--i:1">Built around three promises.</h2>
+
+        <ul class="cards" role="list">
+          <li class="card reveal" style="--i:1">
+            <span class="card__index">01</span>
+            <h3 class="card__title">Curated Fleet</h3>
+            <p class="card__body">
+              Hand-picked imported EVs and intelligent vehicles — including the Zeekr X — inspected,
+              verified, and ready to drive.
+            </p>
+          </li>
+          <li class="card reveal" style="--i:2">
+            <span class="card__index">02</span>
+            <h3 class="card__title">Smart Ownership</h3>
+            <p class="card__body">
+              Clear pricing, flexible financing, and fair trade-ins. No pressure, no hidden numbers —
+              just a decision you feel good about.
+            </p>
+          </li>
+          <li class="card reveal" style="--i:3">
+            <span class="card__index">03</span>
+            <h3 class="card__title">Certified Care</h3>
+            <p class="card__body">
+              Genuine parts and a trained service team in Gujranwala, so your vehicle stays as smart
+              as the day you drove it home.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 4. THE MOMENT / COUNTDOWN ============ -->
+    <section class="moment" id="moment" aria-labelledby="moment-title">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Zeekr X</span><span aria-hidden="true">◦</span>
+          <span>Smart Mobility</span><span aria-hidden="true">◦</span>
+          <span>Electric</span><span aria-hidden="true">◦</span>
+          <span>Gujranwala</span><span aria-hidden="true">◦</span>
+          <span>Zeekr X</span><span aria-hidden="true">◦</span>
+          <span>Smart Mobility</span><span aria-hidden="true">◦</span>
+          <span>Electric</span><span aria-hidden="true">◦</span>
+          <span>Gujranwala</span><span aria-hidden="true">◦</span>
+        </div>
+      </div>
+
+      <div class="shell moment__inner">
+        <p class="section-label reveal">03 — The Moment</p>
+        <h2 id="moment-title" class="moment__title reveal" style="--i:1">The doors open in</h2>
+        <div class="countdown reveal" id="countdown" style="--i:2" role="timer" aria-label="Time until grand opening">
+          <div class="countdown__unit"><span class="countdown__num" data-cd="days">00</span><span class="countdown__label">Days</span></div>
+          <span class="countdown__sep" aria-hidden="true">:</span>
+          <div class="countdown__unit"><span class="countdown__num" data-cd="hours">00</span><span class="countdown__label">Hours</span></div>
+          <span class="countdown__sep" aria-hidden="true">:</span>
+          <div class="countdown__unit"><span class="countdown__num" data-cd="mins">00</span><span class="countdown__label">Minutes</span></div>
+          <span class="countdown__sep" aria-hidden="true">:</span>
+          <div class="countdown__unit"><span class="countdown__num" data-cd="secs">00</span><span class="countdown__label">Seconds</span></div>
+        </div>
+        <p class="moment__note reveal" style="--i:3">Set the date. We'll bring the fleet.</p>
+      </div>
+    </section>
+
+    <!-- ============ 5. RESERVE / FOOTER ============ -->
+    <section class="reserve" id="reserve" aria-labelledby="reserve-title">
+      <div class="shell reserve__inner">
+        <p class="section-label reveal">04 — Reserve</p>
+        <h2 id="reserve-title" class="reserve__title reveal" style="--i:1">Be first through the doors.</h2>
+        <p class="reserve__sub reveal" style="--i:2">
+          Join the list for early access, launch invites, and first look at the fleet.
+        </p>
+
+        <form class="capture capture--center reveal" id="reserve-form" novalidate style="--i:3">
+          <div class="capture__field">
+            <label class="visually-hidden" for="reserve-email">Email address</label>
+            <input
+              class="capture__input"
+              id="reserve-email"
+              name="email"
+              type="email"
+              inputmode="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            />
+            <button class="capture__btn" type="submit">
+              <span>Reserve my spot</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <p class="capture__note" data-role="note">One message when we open. Nothing else.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__grid">
+      <div class="site-footer__brand">
+        <span class="brand__text">Capital Smart Motors</span>
+        <p>Smart mobility for Gujranwala.</p>
+      </div>
+      <div class="site-footer__meta">
+        <p><span>Location</span>Gujranwala, Punjab · Pakistan</p>
+        <p><span>Enquiries</span><a href="mailto:hello@csmgujranwala.com">hello@csmgujranwala.com</a></p>
+        <nav class="site-footer__social" aria-label="Social links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="WhatsApp">WhatsApp</a>
+        </nav>
+      </div>
+    </div>
+    <div class="shell site-footer__base">
+      <span>© <span id="year">2026</span> Capital Smart Motors</span>
+      <span>Coming soon</span>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
